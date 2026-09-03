@@ -6,6 +6,7 @@ const contactSchema = new mongoose.Schema({
     required: true,
     trim: true
   },
+  // add
   company: {
     type: String,
     trim: true
